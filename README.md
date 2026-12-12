@@ -1,7 +1,10 @@
-# Hi, I'm Karan
+# Hi, I'm Karan Patel
 
-I'm learning web development with a focus on web security.
+MSc Cybersecurity graduate with hands-on experience in network security, network operations and IT support.
 
-- Learning: HTML, CSS, JavaScript, Git
+- Experience: Network Security Engineer (Cisco, Splunk, ServiceNow, firewalls, VPN)
+- Education: MSc Cyber Security, University of East Anglia
+- Currently learning: Python, PowerShell, Bash, AWS and Azure networking, web development
+- Looking for: SOC, Network Operations, Junior Network Engineer and IT Support roles in the UK
 - Portfolio: https://patelkaran23.github.io
-- Goal: web developer with cybersecurity skills
+- LinkedIn: https://www.linkedin.com/in/karanpatel-575a142b0
